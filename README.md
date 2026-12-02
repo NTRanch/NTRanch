@@ -13,11 +13,17 @@
   <a href="https://github.com/NTRanch/Strobe"><img src="https://img.shields.io/badge/project-STROBE-521549?style=for-the-badge&logo=github" alt="STROBE design repository"></a>
 </p>
 
-## Welcome to the Ranch
+<div align="center">
+
+<details>
+<summary><strong>Welcome to the Ranch</strong></summary>
 
 Nice Thoughts Ranch is an indie game studio building story-driven games about desire, attention, and the choice to be seen. The cowgirl in the hat is **Nancy T. Rae**, our mascot and host — folks in the know just call her Neto-chan.
 
-## Now in development — STROBE
+</details>
+
+<details>
+<summary><strong>Now in development — STROBE</strong></summary>
 
 **STROBE** is our first title: a character-driven game following ten heroines, each with a hidden hunger and a story told in stages — from unaware, to first spark, to choosing for herself. Agency isn't a theme we gesture at; it's the structure. Every arc turns on the moment she decides.
 
@@ -26,7 +32,10 @@ Nice Thoughts Ranch is an indie game studio building story-driven games about de
 
 *STROBE is an adults-only (18+) title.*
 
-## Now publishing — The Surrender Curriculum
+</details>
+
+<details>
+<summary><strong>Now publishing — The Surrender Curriculum</strong></summary>
 
 A ten-lesson binaural hypnosis audio series: a guided voice over stepped binaural tones, lesson by lesson, each one installing the next. Headphones required. Every lesson is free, every lesson page states plainly what it installs — including its disclosed subliminal layer — and every lesson ships with a Lite edition without one.
 
@@ -35,7 +44,10 @@ A ten-lesson binaural hypnosis audio series: a guided voice over stepped binaura
 
 *The Surrender Curriculum is adults-only (18+) listening.*
 
-## The workshop
+</details>
+
+<details>
+<summary><strong>The workshop</strong></summary>
 
 The Ranch builds its own tools and studies in the open:
 
@@ -43,10 +55,17 @@ The Ranch builds its own tools and studies in the open:
 - **Torogao** — our character-animation editor: 2D puppet rigs, scenes, and a playroom. [NTRanch/Torogao](https://github.com/NTRanch/Torogao)
 - The jam wall — fourteen small games from the Torogao Jam Program, each an experiment that feeds the big builds.
 
-## Contact
+</details>
+
+<details>
+<summary><strong>Contact</strong></summary>
 
 - **itch.io:** [ntranch.itch.io](https://ntranch.itch.io) — our storefront, and the best way to reach the Ranch
 - **YouTube:** [@NTRanchOfficial](https://www.youtube.com/@NTRanchOfficial) — devlogs, trailers, and craft tutorials; everything there is cut for a general audience, the adult work lives on itch.io
 - **Web:** [ntranch.io](https://ntranch.io)
 
 <p align="center"><sub>Ranch rules: everyone depicted is an adult, and every story turns on a choice.</sub></p>
+
+</details>
+
+</div>
